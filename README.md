@@ -1,10 +1,44 @@
-# StatGlass 简体中文补丁
+# StatGlass 简体中文版
 
-为 [StatGlass v0.18.3](https://github.com/steamfield/statglass/tree/v0.18.3) 的 macOS 桌面版提供简体中文界面。这是非官方汉化项目。
+在 Mac 菜单栏查看 CPU、GPU、内存和网速，打开中文仪表盘回看功耗、温度和进程历史。
 
-**[下载源码补丁](https://raw.githubusercontent.com/wen-486/StatGlass-zh-CN/main/StatGlass-0.18.3-zh-CN.patch)** · [查看上游项目](https://github.com/steamfield/statglass) · [许可证](LICENSE)
+**[下载简体中文版 ZIP（约 22 MB）](https://github.com/wen-486/StatGlass-zh-CN/releases/download/v0.18.3-zh.1/StatGlass-0.18.3-zh-CN-arm64.zip)**　·　[发行说明与校验值](https://github.com/wen-486/StatGlass-zh-CN/releases/tag/v0.18.3-zh.1)　·　[下载源码补丁](https://github.com/wen-486/StatGlass-zh-CN/releases/download/v0.18.3-zh.1/StatGlass-0.18.3-zh-CN.patch)
 
-补丁需要在上游源码中应用并重新编译。本仓库不提供安装包。已安装的官方应用无法直接导入这个文件。
+适用于 **Apple Silicon（M1 及后续芯片）和 macOS 26 或更高版本**。本项目基于 [StatGlass v0.18.3](https://github.com/steamfield/statglass/tree/v0.18.3) 制作，由第三方维护。
+
+> [!IMPORTANT]
+> 这是非官方构建，使用本地临时签名（ad hoc），没有开发者 ID 签名或 Apple 公证。macOS 可能阻止打开。若无法确认来源，请保留系统保护并选择[自行编译](#应用补丁)或使用[官方原版](https://github.com/steamfield/statglass/releases/tag/v0.18.3)。
+
+![中文总览，包含系统信息、CPU 和 GPU 曲线及进程排行](docs/overview.png)
+
+*页面截图使用模拟数据，展示中文版布局。设备、读数及开关状态均为示例。*
+
+## 安装与使用
+
+1. 下载上方的 **arm64.zip** 文件。GitHub 自动生成的 Source code 压缩包只包含本仓库的补丁与文档。
+2. 如果已安装 StatGlass，先从菜单栏退出应用，并备份原版应用和需要保留的历史记录。中文版沿用上游应用标识，与原版共用本机数据。
+3. 解压后将 `StatGlass.app` 拖入「应用程序」，从访达打开。点击菜单栏监控图标，在弹出面板中选择「打开仪表盘」。
+4. 在「设置 → 菜单栏」调整显示项目，在「设置 → 监控」调整采样间隔。安装上游更新可能覆盖汉化。
+
+<details>
+<summary><strong>查看设置页截图</strong></summary>
+
+![中文设置页面，展示更新、启动、外观和单位](docs/settings.png)
+
+</details>
+
+<details>
+<summary><strong>校验下载文件</strong></summary>
+
+将发行页的 ZIP、补丁和 [SHA256SUMS](https://github.com/wen-486/StatGlass-zh-CN/releases/download/v0.18.3-zh.1/SHA256SUMS) 放在同一目录。在该目录运行以下命令，两项都应显示 OK。
+
+```sh
+shasum -a 256 -c SHA256SUMS
+```
+
+只下载 ZIP 时，可执行 `shasum -a 256 StatGlass-0.18.3-zh-CN-arm64.zip` 并与发行页核对。校验值用于检查文件完整性，不能代替开发者身份验证。
+
+</details>
 
 ## 汉化范围
 
